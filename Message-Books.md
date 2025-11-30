@@ -30,7 +30,11 @@ Those files have to formated based on the following rules:
 }"
 ```
 
-- Message Books support content randomization in keys and values with placeholders "${identification:type}" (only UUID is supported as a type right now) e.g:
+- Message Books support content randomization in keys and values with placeholders "${identification:type}"
+  -  Currently the following types are supported
+    - UUID
+    - RANDOM_INT_OF_LENGTH_XX
+      - ${my_int1:RANDOM_INT_OF_LENGTH_4}  -> would be replaced with a 4 digit int (3269 for example) in all occurrences.
 
 ```
 "key","partition","timestamp","value"
